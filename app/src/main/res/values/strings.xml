@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_desc">Detecta un botón del control remoto y fuerza la detención de la app en pantalla.</string>
+</resources>
